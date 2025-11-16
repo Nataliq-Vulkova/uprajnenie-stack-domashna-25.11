@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\programirane\\onlain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4AA6E6-3C7A-4E36-ADF7-AC2E9DF78D31}|onlain\\onlain.csproj|c:\\users\\admin\\desktop\\programirane\\onlain\\onlain\\onlain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC4AA6E6-3C7A-4E36-ADF7-AC2E9DF78D31}|onlain\\onlain.csproj|solutionrelative:onlain\\onlain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "onlain.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\onlain\\onlain\\onlain.cs",
+              "RelativeDocumentMoniker": "onlain\\onlain.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\onlain\\onlain\\onlain.cs",
+              "RelativeToolTip": "onlain\\onlain.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwEcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T09:00:52.79Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

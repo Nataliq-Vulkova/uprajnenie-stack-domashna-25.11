@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\programirane\\u-nas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC553E7-AE71-4606-9073-20C839E12196}|u-nas\\u-nas.csproj|c:\\users\\admin\\desktop\\programirane\\u-nas\\u-nas\\\u0446\u0438\u043A\u044A\u043B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FC553E7-AE71-4606-9073-20C839E12196}|u-nas\\u-nas.csproj|solutionrelative:u-nas\\\u0446\u0438\u043A\u044A\u043B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u0446\u0438\u043A\u044A\u043B.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\u-nas\\u-nas\\\u0446\u0438\u043A\u044A\u043B.cs",
+              "RelativeDocumentMoniker": "u-nas\\\u0446\u0438\u043A\u044A\u043B.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\u-nas\\u-nas\\\u0446\u0438\u043A\u044A\u043B.cs",
+              "RelativeToolTip": "u-nas\\\u0446\u0438\u043A\u044A\u043B.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T06:03:06.767Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

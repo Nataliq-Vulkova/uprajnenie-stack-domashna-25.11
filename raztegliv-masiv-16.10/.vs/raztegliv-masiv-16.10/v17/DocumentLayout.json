@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\10a programirane\\raztegliv-masiv-16.10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CCCA6D7-FDEC-4E0F-9C38-BBF2B8AD3807}|raztegliv-masiv-16.10\\raztegliv-masiv-16.10.csproj|c:\\users\\admin\\desktop\\10a programirane\\raztegliv-masiv-16.10\\raztegliv-masiv-16.10\\arraylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CCCA6D7-FDEC-4E0F-9C38-BBF2B8AD3807}|raztegliv-masiv-16.10\\raztegliv-masiv-16.10.csproj|solutionrelative:raztegliv-masiv-16.10\\arraylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CCCA6D7-FDEC-4E0F-9C38-BBF2B8AD3807}|raztegliv-masiv-16.10\\raztegliv-masiv-16.10.csproj|c:\\users\\admin\\desktop\\10a programirane\\raztegliv-masiv-16.10\\raztegliv-masiv-16.10\\raztegliv-masiv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CCCA6D7-FDEC-4E0F-9C38-BBF2B8AD3807}|raztegliv-masiv-16.10\\raztegliv-masiv-16.10.csproj|solutionrelative:raztegliv-masiv-16.10\\raztegliv-masiv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArrayList.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\raztegliv-masiv-16.10\\raztegliv-masiv-16.10\\ArrayList.cs",
+              "RelativeDocumentMoniker": "raztegliv-masiv-16.10\\ArrayList.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\raztegliv-masiv-16.10\\raztegliv-masiv-16.10\\ArrayList.cs",
+              "RelativeToolTip": "raztegliv-masiv-16.10\\ArrayList.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:06:39.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "raztegliv-masiv.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\raztegliv-masiv-16.10\\raztegliv-masiv-16.10\\raztegliv-masiv.cs",
+              "RelativeDocumentMoniker": "raztegliv-masiv-16.10\\raztegliv-masiv.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\raztegliv-masiv-16.10\\raztegliv-masiv-16.10\\raztegliv-masiv.cs",
+              "RelativeToolTip": "raztegliv-masiv-16.10\\raztegliv-masiv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:56:58.955Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

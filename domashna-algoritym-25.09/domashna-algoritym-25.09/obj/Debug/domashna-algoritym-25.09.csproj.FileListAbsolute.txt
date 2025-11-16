@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\10a programirane\domashna-algoritym-25.09\domashna-algoritym-25.09\bin\Debug\domashna-algoritym-25.09.exe.config
+C:\Users\Admin\Desktop\10a programirane\domashna-algoritym-25.09\domashna-algoritym-25.09\bin\Debug\domashna-algoritym-25.09.exe
+C:\Users\Admin\Desktop\10a programirane\domashna-algoritym-25.09\domashna-algoritym-25.09\bin\Debug\domashna-algoritym-25.09.pdb
+C:\Users\Admin\Desktop\10a programirane\domashna-algoritym-25.09\domashna-algoritym-25.09\obj\Debug\domashna-algoritym-25.09.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\domashna-algoritym-25.09\domashna-algoritym-25.09\obj\Debug\domashna-algoritym-25.09.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\domashna-algoritym-25.09\domashna-algoritym-25.09\obj\Debug\domashna-algoritym-25.09.exe
+C:\Users\Admin\Desktop\10a programirane\domashna-algoritym-25.09\domashna-algoritym-25.09\obj\Debug\domashna-algoritym-25.09.pdb

@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\bin\Debug\Stack-words.exe.config
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\bin\Debug\Stack-words.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\bin\Debug\Stack-words.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\obj\Debug\Stack-words.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\obj\Debug\Stack-words.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\obj\Debug\Stack-words.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\obj\Debug\Stack-words.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-words\Stack-words\obj\Debug\Stack-words.exe.config

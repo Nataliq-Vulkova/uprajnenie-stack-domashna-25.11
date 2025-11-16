@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\programirane\ucha-se\ucha-se\bin\Debug\ucha-se.exe.config
+C:\Users\Admin\Desktop\programirane\ucha-se\ucha-se\bin\Debug\ucha-se.exe
+C:\Users\Admin\Desktop\programirane\ucha-se\ucha-se\bin\Debug\ucha-se.pdb
+C:\Users\Admin\Desktop\programirane\ucha-se\ucha-se\obj\Debug\ucha-se.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\programirane\ucha-se\ucha-se\obj\Debug\ucha-se.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\programirane\ucha-se\ucha-se\obj\Debug\ucha-se.exe
+C:\Users\Admin\Desktop\programirane\ucha-se\ucha-se\obj\Debug\ucha-se.pdb

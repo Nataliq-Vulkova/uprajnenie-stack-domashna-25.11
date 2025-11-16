@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86433F7D-3609-4A26-8011-610D0D76BC3C}|zad-4\\zad-4.csproj|C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-4\\zad-4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86433F7D-3609-4A26-8011-610D0D76BC3C}|zad-4\\zad-4.csproj|solutionrelative:zad-4\\zad-4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE21A2C-9E90-4F22-9E47-C3CBE4150A6B}|zad-5\\zad-5.csproj|C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-5\\zad-5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE21A2C-9E90-4F22-9E47-C3CBE4150A6B}|zad-5\\zad-5.csproj|solutionrelative:zad-5\\zad-5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19C6DBD3-BD96-4753-831C-E24F5004136F}|zad-3\\zad-3.csproj|C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-3\\zad-3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19C6DBD3-BD96-4753-831C-E24F5004136F}|zad-3\\zad-3.csproj|solutionrelative:zad-3\\zad-3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5DF4520-8A29-43B2-B292-840F39C13A47}|zad-2\\zad-2.csproj|C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-2\\zad-2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5DF4520-8A29-43B2-B292-840F39C13A47}|zad-2\\zad-2.csproj|solutionrelative:zad-2\\zad-2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FE0E5E-37E2-4F3B-94FA-116DD82D5909}|pregovor\\pregovor.csproj|c:\\users\\admin\\desktop\\10a programirane\\pregovor\\pregovor\\zad-1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FE0E5E-37E2-4F3B-94FA-116DD82D5909}|pregovor\\pregovor.csproj|solutionrelative:pregovor\\zad-1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "zad-5.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-5\\zad-5.cs",
+              "RelativeDocumentMoniker": "zad-5\\zad-5.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-5\\zad-5.cs",
+              "RelativeToolTip": "zad-5\\zad-5.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:00:33.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zad-4.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-4\\zad-4.cs",
+              "RelativeDocumentMoniker": "zad-4\\zad-4.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-4\\zad-4.cs",
+              "RelativeToolTip": "zad-4\\zad-4.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:00:08.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zad-3.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-3\\zad-3.cs",
+              "RelativeDocumentMoniker": "zad-3\\zad-3.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-3\\zad-3.cs",
+              "RelativeToolTip": "zad-3\\zad-3.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:59:53.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "zad-2.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-2\\zad-2.cs",
+              "RelativeDocumentMoniker": "zad-2\\zad-2.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\zad-2\\zad-2.cs",
+              "RelativeToolTip": "zad-2\\zad-2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:58:50.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "zad-1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\pregovor\\zad-1.cs",
+              "RelativeDocumentMoniker": "pregovor\\zad-1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\pregovor\\pregovor\\zad-1.cs",
+              "RelativeToolTip": "pregovor\\zad-1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA7wBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:52:45.07Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

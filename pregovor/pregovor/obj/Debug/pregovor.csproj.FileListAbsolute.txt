@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\10a programirane\pregovor\pregovor\bin\Debug\pregovor.exe.config
+C:\Users\Admin\Desktop\10a programirane\pregovor\pregovor\bin\Debug\pregovor.exe
+C:\Users\Admin\Desktop\10a programirane\pregovor\pregovor\bin\Debug\pregovor.pdb
+C:\Users\Admin\Desktop\10a programirane\pregovor\pregovor\obj\Debug\pregovor.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\pregovor\pregovor\obj\Debug\pregovor.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\pregovor\pregovor\obj\Debug\pregovor.exe
+C:\Users\Admin\Desktop\10a programirane\pregovor\pregovor\obj\Debug\pregovor.pdb

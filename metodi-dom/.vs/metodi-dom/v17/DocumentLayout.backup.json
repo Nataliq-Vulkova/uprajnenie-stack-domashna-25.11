@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA09D40-3345-4770-A458-64020E55D50A}|zad_5\\zad_5.csproj|c:\\users\\admin\\desktop\\programirane\\metodi-dom\\zad_5\\zad_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA09D40-3345-4770-A458-64020E55D50A}|zad_5\\zad_5.csproj|solutionrelative:zad_5\\zad_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7373A2B9-A12B-42A9-9B88-576103C447DC}|zad_4\\zad_4.csproj|c:\\users\\admin\\desktop\\programirane\\metodi-dom\\zad_4\\zad_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7373A2B9-A12B-42A9-9B88-576103C447DC}|zad_4\\zad_4.csproj|solutionrelative:zad_4\\zad_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{202709BF-B3A3-49D7-9DBF-FCDA9DFCCD1A}|zad_2\\zad_2.csproj|c:\\users\\admin\\desktop\\programirane\\metodi-dom\\zad_2\\zad_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{202709BF-B3A3-49D7-9DBF-FCDA9DFCCD1A}|zad_2\\zad_2.csproj|solutionrelative:zad_2\\zad_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A802065-53A9-4115-AE27-D5CC9C148981}|zad_3\\zad_3.csproj|c:\\users\\admin\\desktop\\programirane\\metodi-dom\\zad_3\\zad_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A802065-53A9-4115-AE27-D5CC9C148981}|zad_3\\zad_3.csproj|solutionrelative:zad_3\\zad_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3833F305-C023-4081-A217-1AAC62E2D196}|zad_6\\zad_6.csproj|c:\\users\\admin\\desktop\\programirane\\metodi-dom\\zad_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3833F305-C023-4081-A217-1AAC62E2D196}|zad_6\\zad_6.csproj|solutionrelative:zad_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D599F298-0949-4521-A1A0-C66964056B94}|metodi-dom\\metodi-dom.csproj|c:\\users\\admin\\desktop\\programirane\\metodi-dom\\metodi-dom\\zad_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D599F298-0949-4521-A1A0-C66964056B94}|metodi-dom\\metodi-dom.csproj|solutionrelative:metodi-dom\\zad_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_6\\Program.cs",
+              "RelativeDocumentMoniker": "zad_6\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_6\\Program.cs",
+              "RelativeToolTip": "zad_6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T18:32:49.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zad_5.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_5\\zad_5.cs",
+              "RelativeDocumentMoniker": "zad_5\\zad_5.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_5\\zad_5.cs",
+              "RelativeToolTip": "zad_5\\zad_5.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T18:25:29.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "zad_4.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_4\\zad_4.cs",
+              "RelativeDocumentMoniker": "zad_4\\zad_4.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_4\\zad_4.cs",
+              "RelativeToolTip": "zad_4\\zad_4.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T18:04:02.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "zad_3.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_3\\zad_3.cs",
+              "RelativeDocumentMoniker": "zad_3\\zad_3.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_3\\zad_3.cs",
+              "RelativeToolTip": "zad_3\\zad_3.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T17:52:08.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zad_2.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_2\\zad_2.cs",
+              "RelativeDocumentMoniker": "zad_2\\zad_2.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\zad_2\\zad_2.cs",
+              "RelativeToolTip": "zad_2\\zad_2.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T17:43:03.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "zad_1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\metodi-dom\\zad_1.cs",
+              "RelativeDocumentMoniker": "metodi-dom\\zad_1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\programirane\\metodi-dom\\metodi-dom\\zad_1.cs",
+              "RelativeToolTip": "metodi-dom\\zad_1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T17:40:48.441Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\programirane\onlain\onlain\bin\Debug\onlain.exe.config
+C:\Users\Admin\Desktop\programirane\onlain\onlain\bin\Debug\onlain.exe
+C:\Users\Admin\Desktop\programirane\onlain\onlain\bin\Debug\onlain.pdb
+C:\Users\Admin\Desktop\programirane\onlain\onlain\obj\Debug\onlain.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\programirane\onlain\onlain\obj\Debug\onlain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\programirane\onlain\onlain\obj\Debug\onlain.exe
+C:\Users\Admin\Desktop\programirane\onlain\onlain\obj\Debug\onlain.pdb

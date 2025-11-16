@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\10a programirane\pregovor\zad-3\bin\Debug\zad-3.exe.config
+C:\Users\Admin\Desktop\10a programirane\pregovor\zad-3\bin\Debug\zad-3.exe
+C:\Users\Admin\Desktop\10a programirane\pregovor\zad-3\bin\Debug\zad-3.pdb
+C:\Users\Admin\Desktop\10a programirane\pregovor\zad-3\obj\Debug\zad-3.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\pregovor\zad-3\obj\Debug\zad-3.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\pregovor\zad-3\obj\Debug\zad-3.exe
+C:\Users\Admin\Desktop\10a programirane\pregovor\zad-3\obj\Debug\zad-3.pdb
