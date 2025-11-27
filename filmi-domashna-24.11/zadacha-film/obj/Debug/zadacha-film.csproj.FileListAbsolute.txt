@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\bin\Debug\zadacha-film.exe.config
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\bin\Debug\zadacha-film.exe
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\bin\Debug\zadacha-film.pdb
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\obj\Debug\zadacha-film.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\obj\Debug\zadacha-film.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\obj\Debug\zadacha-film.exe
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\obj\Debug\zadacha-film.pdb
+C:\Users\Admin\Desktop\10a programirane\filmi-domashna-24.11\zadacha-film\obj\Debug\zadacha-film.exe.config

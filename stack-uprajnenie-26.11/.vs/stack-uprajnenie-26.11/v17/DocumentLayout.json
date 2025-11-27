@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C910BB4-3CF4-4E2E-8AB6-1CBFB6DD5A7E}|zad-3-kalkulator\\zad-3-kalkulator.csproj|c:\\users\\admin\\desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-3-kalkulator\\zad-3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C910BB4-3CF4-4E2E-8AB6-1CBFB6DD5A7E}|zad-3-kalkulator\\zad-3-kalkulator.csproj|solutionrelative:zad-3-kalkulator\\zad-3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5A6551-C812-4C9D-9CAB-1F74EE9FF87F}|zad-2-suma-stek\\zad-2-suma-stek.csproj|C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-2-suma-stek\\zad-2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5A6551-C812-4C9D-9CAB-1F74EE9FF87F}|zad-2-suma-stek\\zad-2-suma-stek.csproj|solutionrelative:zad-2-suma-stek\\zad-2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B674F791-DC4C-4706-8BA8-0404415C3720}|zad-1-obyrnat-niz\\zad-1-obyrnat-niz.csproj|C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-1-obyrnat-niz\\zad-1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B674F791-DC4C-4706-8BA8-0404415C3720}|zad-1-obyrnat-niz\\zad-1-obyrnat-niz.csproj|solutionrelative:zad-1-obyrnat-niz\\zad-1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zad-1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-1-obyrnat-niz\\zad-1.cs",
+              "RelativeDocumentMoniker": "zad-1-obyrnat-niz\\zad-1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-1-obyrnat-niz\\zad-1.cs",
+              "RelativeToolTip": "zad-1-obyrnat-niz\\zad-1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:59:47.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "zad-2.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-2-suma-stek\\zad-2.cs",
+              "RelativeDocumentMoniker": "zad-2-suma-stek\\zad-2.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-2-suma-stek\\zad-2.cs",
+              "RelativeToolTip": "zad-2-suma-stek\\zad-2.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAowCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:58:04.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zad-3.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-3-kalkulator\\zad-3.cs",
+              "RelativeDocumentMoniker": "zad-3-kalkulator\\zad-3.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\stack-uprajnenie-26.11\\zad-3-kalkulator\\zad-3.cs",
+              "RelativeToolTip": "zad-3-kalkulator\\zad-3.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:58:51.485Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

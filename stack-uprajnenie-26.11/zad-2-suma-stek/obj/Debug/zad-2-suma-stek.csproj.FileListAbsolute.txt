@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\bin\Debug\zad-2-suma-stek.exe.config
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\bin\Debug\zad-2-suma-stek.exe
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\bin\Debug\zad-2-suma-stek.pdb
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\obj\Debug\zad-2-suma-stek.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\obj\Debug\zad-2-suma-stek.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\obj\Debug\zad-2-suma-stek.exe
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\obj\Debug\zad-2-suma-stek.pdb
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-2-suma-stek\obj\Debug\zad-2-suma-stek.exe.config

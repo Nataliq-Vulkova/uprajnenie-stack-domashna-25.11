@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\bin\Debug\zad-1-obyrnat-niz.exe.config
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\bin\Debug\zad-1-obyrnat-niz.exe
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\bin\Debug\zad-1-obyrnat-niz.pdb
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\obj\Debug\zad-1-obyrnat-niz.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\obj\Debug\zad-1-obyrnat-niz.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\obj\Debug\zad-1-obyrnat-niz.exe
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\obj\Debug\zad-1-obyrnat-niz.pdb
+C:\Users\Admin\Desktop\10a programirane\stack-uprajnenie-26.11\zad-1-obyrnat-niz\obj\Debug\zad-1-obyrnat-niz.exe.config

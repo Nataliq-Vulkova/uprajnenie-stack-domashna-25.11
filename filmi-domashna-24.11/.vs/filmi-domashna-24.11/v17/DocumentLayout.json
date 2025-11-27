@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\10a programirane\\filmi-domashna-24.11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05CF1FD8-19FE-4BEE-93C1-D25A335EAB57}|zadacha-film\\zadacha-film.csproj|c:\\users\\admin\\desktop\\10a programirane\\filmi-domashna-24.11\\zadacha-film\\filmi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CF1FD8-19FE-4BEE-93C1-D25A335EAB57}|zadacha-film\\zadacha-film.csproj|solutionrelative:zadacha-film\\filmi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Filmi.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\filmi-domashna-24.11\\zadacha-film\\Filmi.cs",
+              "RelativeDocumentMoniker": "zadacha-film\\Filmi.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\filmi-domashna-24.11\\zadacha-film\\Filmi.cs",
+              "RelativeToolTip": "zadacha-film\\Filmi.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:17:41.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

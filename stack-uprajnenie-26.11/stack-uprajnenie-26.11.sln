@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad-1-obyrnat-niz", "zad-1-obyrnat-niz\zad-1-obyrnat-niz.csproj", "{B674F791-DC4C-4706-8BA8-0404415C3720}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad-2-suma-stek", "zad-2-suma-stek\zad-2-suma-stek.csproj", "{6E5A6551-C812-4C9D-9CAB-1F74EE9FF87F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad-3-kalkulator", "zad-3-kalkulator\zad-3-kalkulator.csproj", "{4C910BB4-3CF4-4E2E-8AB6-1CBFB6DD5A7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B674F791-DC4C-4706-8BA8-0404415C3720}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B674F791-DC4C-4706-8BA8-0404415C3720}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B674F791-DC4C-4706-8BA8-0404415C3720}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B674F791-DC4C-4706-8BA8-0404415C3720}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E5A6551-C812-4C9D-9CAB-1F74EE9FF87F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E5A6551-C812-4C9D-9CAB-1F74EE9FF87F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E5A6551-C812-4C9D-9CAB-1F74EE9FF87F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E5A6551-C812-4C9D-9CAB-1F74EE9FF87F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C910BB4-3CF4-4E2E-8AB6-1CBFB6DD5A7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C910BB4-3CF4-4E2E-8AB6-1CBFB6DD5A7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C910BB4-3CF4-4E2E-8AB6-1CBFB6DD5A7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C910BB4-3CF4-4E2E-8AB6-1CBFB6DD5A7E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E98F9602-FE0C-41E6-B8EF-E797A52EC8BC}
+	EndGlobalSection
+EndGlobal
